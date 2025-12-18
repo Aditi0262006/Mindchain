@@ -182,19 +182,6 @@ MindChain/
 - **Advanced Analytics:** Personalized insights into mindfulness journey
 - **Direct Creator Payments:** Enhanced monetization for workshop creators
 
----
-
-## 👥 Team
-
-<div align="center">
-
-| <img src="https://github.com/Lakshya0000.png" alt="Lakshya Agarwal" width="100" height="100" style="border-radius:50%"/> | <img src="https://github.com/aditya-gg04.png" alt="Aditya Gunjkar" width="100" height="100" style="border-radius:50%"/> | <img src="https://github.com/nachiketdeore09.png" alt="Nachiket Deore" width="100" height="100" style="border-radius:50%"/> |
-| :----------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------: |
-|                                                   **Lakshya Agarwal**                                                    |                                                   **Aditya Gunjkar**                                                    |                                                     **Nachiket Deore**                                                      |
-|                                                  Frontend & Blockchain                                                   |                                                    Frontend & UI/UX                                                     |                                                       Smart Contracts                                                       |
-|                                         [GitHub](https://github.com/Lakshya0000)                                         |                                        [GitHub](https://github.com/aditya-gg04)                                         |                                        [GitHub](https://github.com/nachiketdeore09)                                         |
-
-</div>
 
 ---
 
